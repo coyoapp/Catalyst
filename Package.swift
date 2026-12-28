@@ -33,6 +33,11 @@ let package = Package(
             resources: [
                 .process("Resources")
             ]
+        ),
+        .testTarget(
+            name: "CatalystTests",
+            dependencies: ["Catalyst"],
+            path: "iOS/Catalyst/Tests/CatalystTests"
         )
     ]
 )

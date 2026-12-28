@@ -28,6 +28,11 @@ let package = Package(
             resources: [
                 .process("Resources")
             ]
+        ),
+        .testTarget(
+            name: "CatalystTests",
+            dependencies: ["Catalyst"],
+            path: "Tests/CatalystTests"
         )
     ]
 )
