@@ -44,6 +44,31 @@ Before submitting a PR, ensure:
 * The component looks correct in **Demo Applications**.
 * You have tested on a small screen (e.g., iPhone SE) and a large tablet.
 
+### 4.1. Automated Tests (iOS)
+
+| Type | Use it for | Location |
+|------|------------|----------|
+| Unit | Logic without a view, such as which colors a style uses | `iOS/Catalyst/Tests/CatalystTests/Unit` |
+| Accessibility | The label, traits and identifiers of a component | `iOS/Catalyst/Tests/CatalystTests/Accessibility` |
+| UI | Taps and navigation in a running app | `iOS/CatalystDemo/Demo/CatalystDemoUITests` |
+
+Run the unit and accessibility tests from the repository root:
+
+```bash
+xcodebuild test -scheme Catalyst -destination 'platform=iOS Simulator,name=iPhone 17'
+```
+
+Run the demo app and UI tests from the repository root:
+
+```bash
+xcodebuild test -project iOS/CatalystDemo/Demo/CatalystDemo.xcodeproj -scheme CatalystDemo -destination 'platform=iOS Simulator,name=iPhone 17' -parallel-testing-enabled NO
+```
+
+Use the name of any simulator you have installed. To list them, run `xcrun simctl list devices available`.
+
+* **Accessibility tests** read a component with `AccessibilityTree.nodes(of:)`. See `CatButtonAccessibilityTests` for an example.
+* **Components that wrap a UIKit view** can't be tested reliably in the package, because its tests run without an app. Test those in the demo project.
+
 ## 5. Review Process
 * All PRs require approval from the **@coyoapp/mobile-design-core** team.
 * Your branch must be up-to-date with `main` before merging.
