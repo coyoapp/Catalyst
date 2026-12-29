@@ -28,9 +28,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		4CCEEA412E7C1CB30087F5DE /* CatalistDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatalistDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		4CCEEA512E7C1CB40087F5DE /* CatalistDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalistDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		4CCEEA5B2E7C1CB40087F5DE /* CatalistDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalistDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CCEEA412E7C1CB30087F5DE /* CatalystDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatalystDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CCEEA512E7C1CB40087F5DE /* CatalystDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalystDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CCEEA5B2E7C1CB40087F5DE /* CatalystDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalystDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -91,9 +91,9 @@
 		4CCEEA422E7C1CB30087F5DE /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4CCEEA412E7C1CB30087F5DE /* CatalistDemo.app */,
-				4CCEEA512E7C1CB40087F5DE /* CatalistDemoTests.xctest */,
-				4CCEEA5B2E7C1CB40087F5DE /* CatalistDemoUITests.xctest */,
+				4CCEEA412E7C1CB30087F5DE /* CatalystDemo.app */,
+				4CCEEA512E7C1CB40087F5DE /* CatalystDemoTests.xctest */,
+				4CCEEA5B2E7C1CB40087F5DE /* CatalystDemoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4CCEEA402E7C1CB30087F5DE /* CatalistDemo */ = {
+		4CCEEA402E7C1CB30087F5DE /* CatalystDemo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4CCEEA652E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemo" */;
+			buildConfigurationList = 4CCEEA652E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemo" */;
 			buildPhases = (
 				4CCEEA3D2E7C1CB30087F5DE /* Sources */,
 				4CCEEA3E2E7C1CB30087F5DE /* Frameworks */,
@@ -123,17 +123,17 @@
 			fileSystemSynchronizedGroups = (
 				4CCEEA432E7C1CB30087F5DE /* CatalystDemo */,
 			);
-			name = CatalistDemo;
+			name = CatalystDemo;
 			packageProductDependencies = (
 				4CD7F3FF2EE9C62700AFDA16 /* Catalyst */,
 			);
 			productName = Demo;
-			productReference = 4CCEEA412E7C1CB30087F5DE /* CatalistDemo.app */;
+			productReference = 4CCEEA412E7C1CB30087F5DE /* CatalystDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
-		4CCEEA502E7C1CB40087F5DE /* CatalistDemoTests */ = {
+		4CCEEA502E7C1CB40087F5DE /* CatalystDemoTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4CCEEA682E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemoTests" */;
+			buildConfigurationList = 4CCEEA682E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemoTests" */;
 			buildPhases = (
 				4CCEEA4D2E7C1CB40087F5DE /* Sources */,
 				4CCEEA4E2E7C1CB40087F5DE /* Frameworks */,
@@ -147,16 +147,16 @@
 			fileSystemSynchronizedGroups = (
 				4CCEEA542E7C1CB40087F5DE /* CatalystDemoTests */,
 			);
-			name = CatalistDemoTests;
+			name = CatalystDemoTests;
 			packageProductDependencies = (
 			);
 			productName = DemoTests;
-			productReference = 4CCEEA512E7C1CB40087F5DE /* CatalistDemoTests.xctest */;
+			productReference = 4CCEEA512E7C1CB40087F5DE /* CatalystDemoTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		4CCEEA5A2E7C1CB40087F5DE /* CatalistDemoUITests */ = {
+		4CCEEA5A2E7C1CB40087F5DE /* CatalystDemoUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4CCEEA6B2E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemoUITests" */;
+			buildConfigurationList = 4CCEEA6B2E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemoUITests" */;
 			buildPhases = (
 				4CCEEA572E7C1CB40087F5DE /* Sources */,
 				4CCEEA582E7C1CB40087F5DE /* Frameworks */,
@@ -170,11 +170,11 @@
 			fileSystemSynchronizedGroups = (
 				4CCEEA5E2E7C1CB40087F5DE /* CatalystDemoUITests */,
 			);
-			name = CatalistDemoUITests;
+			name = CatalystDemoUITests;
 			packageProductDependencies = (
 			);
 			productName = DemoUITests;
-			productReference = 4CCEEA5B2E7C1CB40087F5DE /* CatalistDemoUITests.xctest */;
+			productReference = 4CCEEA5B2E7C1CB40087F5DE /* CatalystDemoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -200,7 +200,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 4CCEEA3C2E7C1CB30087F5DE /* Build configuration list for PBXProject "CatalistDemo" */;
+			buildConfigurationList = 4CCEEA3C2E7C1CB30087F5DE /* Build configuration list for PBXProject "CatalystDemo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -217,9 +217,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4CCEEA402E7C1CB30087F5DE /* CatalistDemo */,
-				4CCEEA502E7C1CB40087F5DE /* CatalistDemoTests */,
-				4CCEEA5A2E7C1CB40087F5DE /* CatalistDemoUITests */,
+				4CCEEA402E7C1CB30087F5DE /* CatalystDemo */,
+				4CCEEA502E7C1CB40087F5DE /* CatalystDemoTests */,
+				4CCEEA5A2E7C1CB40087F5DE /* CatalystDemoUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -275,12 +275,12 @@
 /* Begin PBXTargetDependency section */
 		4CCEEA532E7C1CB40087F5DE /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 4CCEEA402E7C1CB30087F5DE /* CatalistDemo */;
+			target = 4CCEEA402E7C1CB30087F5DE /* CatalystDemo */;
 			targetProxy = 4CCEEA522E7C1CB40087F5DE /* PBXContainerItemProxy */;
 		};
 		4CCEEA5D2E7C1CB40087F5DE /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 4CCEEA402E7C1CB30087F5DE /* CatalistDemo */;
+			target = 4CCEEA402E7C1CB30087F5DE /* CatalystDemo */;
 			targetProxy = 4CCEEA5C2E7C1CB40087F5DE /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -500,7 +500,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalistDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CatalistDemo";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalystDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CatalystDemo";
 				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Debug;
@@ -523,7 +523,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalistDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CatalistDemo";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalystDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CatalystDemo";
 				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Release;
@@ -545,7 +545,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Demo;
+				TEST_TARGET_NAME = CatalystDemo;
 				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Debug;
@@ -567,7 +567,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = Demo;
+				TEST_TARGET_NAME = CatalystDemo;
 				XROS_DEPLOYMENT_TARGET = 2.4;
 			};
 			name = Release;
@@ -575,7 +575,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4CCEEA3C2E7C1CB30087F5DE /* Build configuration list for PBXProject "CatalistDemo" */ = {
+		4CCEEA3C2E7C1CB30087F5DE /* Build configuration list for PBXProject "CatalystDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4CCEEA632E7C1CB40087F5DE /* Debug */,
@@ -584,7 +584,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4CCEEA652E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemo" */ = {
+		4CCEEA652E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4CCEEA662E7C1CB40087F5DE /* Debug */,
@@ -593,7 +593,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4CCEEA682E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemoTests" */ = {
+		4CCEEA682E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemoTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4CCEEA692E7C1CB40087F5DE /* Debug */,
@@ -602,7 +602,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4CCEEA6B2E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalistDemoUITests" */ = {
+		4CCEEA6B2E7C1CB40087F5DE /* Build configuration list for PBXNativeTarget "CatalystDemoUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4CCEEA6C2E7C1CB40087F5DE /* Debug */,
