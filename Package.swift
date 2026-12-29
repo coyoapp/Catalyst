@@ -34,9 +34,14 @@ let package = Package(
                 .process("Resources")
             ]
         ),
+        // Test-only C helper. It is not part of the library product, so apps never build it.
+        .target(
+            name: "CatalystTestSupport",
+            path: "iOS/Catalyst/Tests/CatalystTestSupport"
+        ),
         .testTarget(
             name: "CatalystTests",
-            dependencies: ["Catalyst"],
+            dependencies: ["Catalyst", "CatalystTestSupport"],
             path: "iOS/Catalyst/Tests/CatalystTests"
         )
     ]
